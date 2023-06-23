@@ -1,3 +1,4 @@
+
 # Introduction
 
 The Terraform provider for Apstra [available here](https://registry.terraform.io/providers/Juniper/apstra/latest), enables terraform users to automate Apstra.
@@ -5,11 +6,11 @@ The Terraform provider for Apstra [available here](https://registry.terraform.io
 Integrating Terraform Cloud and Github allows users to incorporate CI/CD concepts into their network provisioning workflow, enabling a more cloud-like experience to managing their datacenter. 
 This repo provides sample code that can be used to automate Apstra via github and terraform
 
-#Apstra Instance
+# Apstra Instance
 
 For this an internet-accessible Apstra will be needed. This could be via Apstra Cloud Labs (https://cloudlabs.apstra.com/) or your own Apstra installation. If you would like access to Apstra for this lab please contact your Juniper account team.
 
-#Setting up Terraform Cloud
+# Setting up Terraform Cloud
 
 Login to Terraform Cloud. If you have a Github account, that can be used to login to Terraform Cloud as well.
 After logging into Terraform Cloud.
