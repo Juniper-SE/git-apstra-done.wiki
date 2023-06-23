@@ -24,13 +24,66 @@ This step is for downstream connections from Terraform To Apstra
 This step will permit Github to execute actions in Terraform Cloud as the user
 <img width="2185" alt="GenerateTFToken" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/0c717d11-9c65-4f94-916b-ea10f3ca72bd">
 
+Note the API token.
+
 # Setting up Github
 
 ## Clone The Repo
 
 <img width="1759" alt="CloneRepo" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/353f7bfc-d313-4684-a99f-8f7d701ab5c6">
 
+The repo can be private or public
+
 <img width="1762" alt="CloneRepo2" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/aa1a4722-399e-49e0-93ff-74973722aaf5">
 
-The repo can be private or public
+## Set up the variables for the github Repo
+
+### Set up the TF_API_TOKEN
+<img width="1653" alt="SetupTFAPISecret" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/bc2c9544-1fec-471a-9fda-204584016241">
+
+### Set up APSTRA_URL, APSTRA_USER and APSTRA_PASS
+<img width="1713" alt="SetupEnvVars" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/29266c80-feb3-4d2d-80af-51b332c6c403">
+
+# Run Terraform from Github to make a change
+
+## Make a Branch, Make a Change
+<img width="812" alt="makebranch" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/6cbccb75-49c4-4d6b-a2b1-c8f2e3c303e0">
+
+<img width="961" alt="makebarnch2" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/8bd98692-61fb-42fa-9121-2db89bf90916">
+
+## Create PR
+
+When a PR is made, note that the terraform plan is being run 
+<img width="1278" alt="WhenPRIsMade" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/236cd015-928a-4b6a-a4b2-01c2b99b981f">
+
+After the terraform plan is run, the comment is updated with the proposed change.
+
+<img width="1303" alt="TerraformPlan" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/34cb5a84-f2e0-4e8a-8684-118d0070452d">
+
+## Merge the PR
+
+### Run on Terraform Apply
+When the PR is merged the Actions show the Terraform Apply
+
+Running
+
+<img width="1749" alt="TerraformApplyOnMerge" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/deee485a-9958-4976-a922-1d3071ee1060">
+
+Complete
+
+<img width="1732" alt="RunOnGithub" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/49130b57-53e5-4a1e-be37-df46fd27c2f2">
+
+### Run on Terraform Cloud
+
+ 
+<img width="1716" alt="TerraformCloudApply" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/6eb7806d-2272-40b3-8c35-7c61124fc31f">
+
+
+# Change Made into Apstra
+
+<img width="1096" alt="ChangeInApstra" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/75081cd1-f776-455c-ab51-374aa97d3f0a">
+
+
+
+
 
