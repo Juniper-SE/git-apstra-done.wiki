@@ -2,9 +2,11 @@
 # Introduction
 
 The Terraform provider for Apstra [available here](https://registry.terraform.io/providers/Juniper/apstra/latest), enables terraform users to automate Apstra.
+<img width="612" alt="image" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/af8ea4f5-fb96-4177-9a9a-7c4a83c9e653">
 
 Integrating Terraform Cloud and Github allows users to incorporate CI/CD concepts into their network provisioning workflow, enabling a more cloud-like experience to managing their datacenter. 
 This repo provides sample code that can be used to automate Apstra via github and terraform
+
 
 # Apstra Instance
 
