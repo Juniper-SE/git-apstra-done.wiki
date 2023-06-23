@@ -63,8 +63,9 @@ After the terraform plan is run, the comment is updated with the proposed change
 
 ## Merge the PR
 
-### Run on Terraform Apply
-When the PR is merged the Actions show the Terraform Apply
+### Terraform Apply Runs on merge
+
+When the PR is merged the Actions Terraform Apply starts running
 
 Running
 
