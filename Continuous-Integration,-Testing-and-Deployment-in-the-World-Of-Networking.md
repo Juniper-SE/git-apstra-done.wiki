@@ -4,6 +4,8 @@ Apstra's intent-based networking permits network admins to bring the cloud-like 
 
 # Rationale - What does Apstra, Terraform and Github working in tandem enable?
 
+
+## What Apstra enables
 Apstra Intent-Based Networking liberates network admins from concerning themselves with the details of the configs in switches, instead focusing on the outcome they would like to see on the network. It is also API driven, which makes it possible to build integrations on top of it.
 
 
@@ -26,7 +28,7 @@ There is a subtle condition that all operators would need to share a common terr
 Continuous Integration and Deployment.
 
 The big difference between how software gets deployed these days and how networking changes are made is the speed of change.
-Software changes, assuming that the change passes the automated tests, are near-instantaneous. A fix can be pushed out to a branch, a Pull Request created, reviewed and when the merge is made automatically deployed.
+Software changes, assuming that the change passes the automated tests, are near-instantaneous. A fix can be pushed out to a branch, a Pull Request created, reviewed and when the merge is made, automatically deployed.
 
 Between Github, Terraform and Apstra, matching automation can be created to deliver Continuous Integration, Testing and Deployment to the networking world
 
