@@ -6,17 +6,21 @@ Apstra's intent-based networking permits network admins to bring the cloud-like 
 
 Apstra Intent-Based Networking allows network admins to concern themselves with the details of the configs in switches, instead focusing on the outcome they would like to see on the network. 
 
-## What Infrastructure As Code buys you
+## What Infrastructure As Code enables
+
 The Terraform Provider for Apstra builds on the Apstra API. With the terraform provider in place, now the network outcomes that are sought can be expressed as a yaml file. Expressing infrastructure changes as code opens the door to a whole new way of managing the datacenter networks.
 - Changes can be expressed as yaml files as opposed to a series of screenshots 
 - Changes can be recorded and tracked on standard code repositories such as github
 - Standard software engineering practices such as Pull Requests and Merges can be used to review changes before they are made
+- Integrating network deployments into application deployments seamlessly
+-- Application deployments already use Terraform. 
+-- The networking components needed for the application deployments can roll forwards alongside the application deployments seamlessly
 
 There is a subtle condition that all operators would need to share a common terraform state. This problem is handily solved by sharing a common backend in TF and/or using a solution such as Terraform Cloud or Atlantis.
 
-## What Github + Terraform + Apstra buys you
+## What Github + Terraform + Apstra enables
 
-In a word, Continuous Integration and Deployment.
+Continuous Integration and Deployment.
 
 The big difference between how software gets deployed these days and how networking changes are made is the speed of change.
 Software changes, assuming that the change passes the automated tests, are near-instantaneous. A fix can be pushed out to a branch, a Pull Request created, reviewed and when the merge is made automatically deployed.
