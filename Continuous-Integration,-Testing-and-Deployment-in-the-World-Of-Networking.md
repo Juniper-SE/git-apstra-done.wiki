@@ -10,13 +10,13 @@ Apstra Intent-Based Networking liberates network admins from concerning themselv
 ## What Terraform for Apstra enables
 
 The Terraform Provider for Apstra builds on the Apstra API. With the terraform provider in place, now the network outcomes that are sought can be expressed as a yaml file. Expressing infrastructure changes as code opens the door to a whole new way of managing the datacenter networks.
-* Changes can be expressed as yaml files as opposed to a series of screenshots 
+* Changes can be expressed as [HCL (Hashicorp Config Language)](https://github.com/hashicorp/hcl) files as opposed to a series of screenshots 
 * Changes can be recorded and tracked on standard code repositories such as github
 * Standard software engineering practices such as Pull Requests and Merges can be used to review changes before they are made
-* Integrating network deployments into application deployments seamlessly
+* Network deployments can be integrated into application deployments seamlessly
   * Application deployments already use Terraform. 
   * The networking components needed for the application deployments can roll forwards alongside the application deployments seamlessly
-* Using IaaC permits operators to easily duplicate work.
+* Operators can easily duplicate work
   * "Make me a vnet that looks like vnet_prod_1 but with a different vlan" is a matter of duplicating the relevant section of Infrastructure config and making changes, as opposed to going through the UI steps again.
 
 There is a subtle condition that all operators would need to share a common terraform state. This problem is handily solved by sharing a common backend in TF and/or using a solution such as Terraform Cloud or Atlantis.
@@ -33,7 +33,7 @@ Between Github, Terraform and Apstra, matching automation can be created to deli
 ![newgitapstra-GitTFAPstra drawio (2)](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/9924c5dc-eecf-4a86-9667-1700c886dfbf)
 
 
-- In this picture, the green network admin wishes to make a change to the network. They express this change as a Terraform config, and create a Pull Request, requesting a review from the blue network admin.
+- The green network admin wishes to make a change to the network. They express this change as a Terraform config, and create a Pull Request, requesting a review from the blue network admin.
 
 - The github actions are programmed to run "terraform plan" on the proposed change. This runs in a Terraform Cloud instance.
 
