@@ -9,10 +9,10 @@ Apstra Intent-Based Networking allows network admins to concern themselves with 
 ## What Infrastructure As Code enables
 
 The Terraform Provider for Apstra builds on the Apstra API. With the terraform provider in place, now the network outcomes that are sought can be expressed as a yaml file. Expressing infrastructure changes as code opens the door to a whole new way of managing the datacenter networks.
-- Changes can be expressed as yaml files as opposed to a series of screenshots 
-- Changes can be recorded and tracked on standard code repositories such as github
-- Standard software engineering practices such as Pull Requests and Merges can be used to review changes before they are made
-- Integrating network deployments into application deployments seamlessly
+* Changes can be expressed as yaml files as opposed to a series of screenshots 
+* Changes can be recorded and tracked on standard code repositories such as github
+* Standard software engineering practices such as Pull Requests and Merges can be used to review changes before they are made
+* Integrating network deployments into application deployments seamlessly
 ** Application deployments already use Terraform. 
 ** The networking components needed for the application deployments can roll forwards alongside the application deployments seamlessly
 
