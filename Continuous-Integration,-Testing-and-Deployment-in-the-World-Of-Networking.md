@@ -2,11 +2,12 @@
 
 Apstra's intent-based networking permits network admins to bring the cloud-like experience to Datacenter Administration. The terraform provider for Apstra permits the Infrastructure as Code approach. Integrating git with a terraform cloud instance that talks to Apstra permits the users to have an automated deployment process, very similar to how software gets tested and deployed today.
 
-# Rationale 
+# Rationale - What does Apstra, Terraform and Github working in tandem enable?
 
-Apstra Intent-Based Networking allows network admins to concern themselves with the details of the configs in switches, instead focusing on the outcome they would like to see on the network. 
+Apstra Intent-Based Networking allows network admins to concern themselves with the details of the configs in switches, instead focusing on the outcome they would like to see on the network. It is also API driven, which makes it possible to build integrations on top of it.
 
-## What Infrastructure As Code enables
+
+## What Terraform for Apstra enables
 
 The Terraform Provider for Apstra builds on the Apstra API. With the terraform provider in place, now the network outcomes that are sought can be expressed as a yaml file. Expressing infrastructure changes as code opens the door to a whole new way of managing the datacenter networks.
 * Changes can be expressed as yaml files as opposed to a series of screenshots 
