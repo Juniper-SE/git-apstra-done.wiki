@@ -1,8 +1,8 @@
-#Introduction
+# Introduction
 
 Apstra's intent-based networking permits network admins to bring the cloud-like experience to Datacenter Administration. The terraform provider for Apstra permits the Infrastructure as Code approach. Integrating git with a terraform cloud instance that talks to Apstra permits the users to have an automated deployment process, very similar to how software gets tested and deployed today.
 
-#Rationale 
+# Rationale 
 
 Apstra Intent-Based Networking allows network admins to concern themselves with the details of the configs in switches, instead focusing on the outcome they would like to see on the network. 
 
@@ -12,13 +12,34 @@ The Terraform Provider for Apstra builds on the Apstra API. With the terraform p
 - Changes can be recorded and tracked on standard code repositories such as github
 - Standard software engineering practices such as Pull Requests and Merges can be used to review changes before they are made
 
-## What Github + Terraform Cloud + Apstra buys you
+There is a subtle condition that all operators would need to share a common terraform state. This problem is handily solved by sharing a common backend in TF and/or using a solution such as Terraform Cloud or Atlantis.
+
+## What Github + Terraform + Apstra buys you
 
 In a word, Continuous Integration and Deployment.
 
 The big difference between how software gets deployed these days and how networking changes are made is the speed of change.
 Software changes, assuming that the change passes the automated tests, are near-instantaneous. A fix can be pushed out to a branch, a Pull Request created, reviewed and when the merge is made automatically deployed.
 
-Network changes on the other hand tend to be less smooth 
+Between Github, Terraform and Apstra, matching automation can be created to deliver Continuous Integration, Testing and Deployment to the networking world
+
+![newgitapstra-GitTFAPstra drawio (2)](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/9924c5dc-eecf-4a86-9667-1700c886dfbf)
+
+
+- In this picture, the green network admin wishes to make a change to the network. They express this change as a Terraform config, and create a Pull Request, requesting a review from the blue network admin.
+
+- The github actions are programmed to run "terraform plan" on the proposed change. This runs in a Terraform Cloud instance.
+
+- The blue network admin, in addition to the the proposed config can also see the terraform plan, and then approve (or reject it)
+
+- Upon approval and a successful merge, the github actions deploy the change into Apstra
+
+Note that this is only the very basic case. 
+
+Just as easily, as shown below, one could have a situation where upon a Pull Request, the Github Actions deploy into a testing environment, automatically execute tests and update the  results to the PR. This would afford an extra level of comfort. 
+
+
+![newgitapstra-GitTFApstraTestEnv drawio](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/68a4fbd0-d908-4fa3-b573-2c97664a261b)
+
 
 
