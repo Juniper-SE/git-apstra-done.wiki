@@ -13,8 +13,10 @@ The Terraform Provider for Apstra builds on the Apstra API. With the terraform p
 * Changes can be recorded and tracked on standard code repositories such as github
 * Standard software engineering practices such as Pull Requests and Merges can be used to review changes before they are made
 * Integrating network deployments into application deployments seamlessly
-** Application deployments already use Terraform. 
-** The networking components needed for the application deployments can roll forwards alongside the application deployments seamlessly
+* * Application deployments already use Terraform. 
+* * The networking components needed for the application deployments can roll forwards alongside the application deployments seamlessly
+* Using IaaC permits operators to easily duplicate work.
+* * "Make me a vnet that looks like vnet_prod_1 but with a different vlan" is a matter of duplicating the relevant section of Infrastructure config and making changes, as opposed to going through the UI steps again.
 
 There is a subtle condition that all operators would need to share a common terraform state. This problem is handily solved by sharing a common backend in TF and/or using a solution such as Terraform Cloud or Atlantis.
 
