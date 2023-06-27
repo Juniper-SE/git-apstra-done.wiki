@@ -26,9 +26,20 @@ For this an internet-accessible Apstra will be needed. This could be via Apstra 
 ## Setting up Terraform Cloud
 
 Login to Terraform Cloud. If you have a Github account, that can be used to login to Terraform Cloud as well.
-After logging into Terraform Cloud.
+
+## Create New Organization
+
+If your Terraform Cloud Instance does not already have an organization, create one
+
+<img width="1810" alt="CreateOrg" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/490049b5-8721-4874-ba7f-0073b581019a">
+
+
 ## Create a Terraform Cloud Workspace. Choose API driven Workflow
 <img width="1615" alt="APIDrivenWorkflow" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/cc03661c-de5f-41fa-b456-85a6e5962c88">
+
+Note the Organization and Workspace names, they will be needed later
+
+<img width="1791" alt="TerraformOrg" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/a0f18ed2-c69b-40af-9c78-a77e4b2231a3">
 
 ### Create Environment Variables for the Apstra URL, Username and Password (APSTRA_URL, APSTRA_USER and APSTRA_PASS)
 <img width="2995" alt="SetupEnvVarsInTFCloud" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/4755e594-0925-4a2b-9564-11ac56f1f9dc">
