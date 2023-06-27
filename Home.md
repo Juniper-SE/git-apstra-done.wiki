@@ -47,6 +47,13 @@ This step is for downstream connections from Terraform To Apstra
 
 ### Generate a TF Token
 This step will permit Github to execute actions in Terraform Cloud as the user
+
+Navigate to User Settings -> Tokens 
+
+<img width="2119" alt="CreateTFToken" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/fee5d73c-1013-495c-b3da-4168389acf9b">
+
+Generate the API token
+
 <img width="2185" alt="GenerateTFToken" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/0c717d11-9c65-4f94-916b-ea10f3ca72bd">
 
 Note the API token.
