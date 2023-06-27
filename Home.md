@@ -75,6 +75,11 @@ These map to the organization and workspace in Terraform Cloud that were set up
 ## Make a Branch, Make a Change
 <img width="812" alt="makebranch" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/6cbccb75-49c4-4d6b-a2b1-c8f2e3c303e0">
 
+We will make a simple change (change the name of the Property Set)
+<img width="1224" alt="gitdiff" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/b43ec56c-3c4d-4a47-a5ed-046466159487">
+
+Let us push the change into the repo
+
 <img width="961" alt="makebarnch2" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/8bd98692-61fb-42fa-9121-2db89bf90916">
 
 ## Create PR
@@ -109,7 +114,6 @@ Complete
 # Change Made into Apstra
 
 <img width="1096" alt="ChangeInApstra" src="https://github.com/Juniper-SE/git-apstra-done/assets/2322011/75081cd1-f776-455c-ab51-374aa97d3f0a">
-
 
 
 
