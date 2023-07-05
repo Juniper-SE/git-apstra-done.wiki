@@ -5,7 +5,7 @@ The Terraform provider for Apstra [available here](https://registry.terraform.io
 
 Integrating Terraform Cloud and Github allows users to incorporate CI/CD concepts into their network provisioning workflow, enabling a more cloud-like experience to managing their datacenter. 
 
-![newgitapstra-GitTFAPstra drawio (3)](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/c68698cf-da06-4478-ba42-6c24735db93f)
+![newgitapstra-GitTFAPstra drawio](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/fa4c5126-2d14-4369-a46c-65660c23e2dc)
 
 
 This repo provides sample code that can be used to automate Apstra via github and terraform
