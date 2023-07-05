@@ -32,7 +32,8 @@ Software changes, assuming that the change passes the automated tests, are near-
 
 Between Github, Terraform and Apstra, matching automation can be created to deliver Continuous Integration, Testing and Deployment to the networking world
 
-![newgitapstra-GitTFAPstra drawio (3)](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/b9d17ba7-0e91-40cc-9a84-956c9c3420ea)
+![newgitapstra-GitTFAPstra drawio](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/00098d4a-51a5-45a6-a3c9-d4a4306fc4c7)
+
 
 - The green network admin wishes to make a change to the network. They express this change as a Terraform config, and create a Pull Request, requesting a review from the blue network admin.
 
@@ -47,7 +48,8 @@ Note that this is only the very basic case.
 Just as easily, as shown below, one could have a situation where upon a Pull Request, the Github Actions deploy into a testing environment, automatically execute tests and update the  results to the PR. This would afford an extra level of comfort. 
 
 
-![newgitapstra-GitTFApstraTestEnv drawio (1)](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/cc331d09-a346-487f-8cff-e34281150520)
+![newgitapstra-GitTFApstraTestEnv drawio](https://github.com/Juniper-SE/git-apstra-done/assets/2322011/2a1b29b3-0a39-42ea-af47-4cbd053f817d)
+
 
 
 
